@@ -1,0 +1,9 @@
+[project]
+name = "jagadish-ai-launch-people-protection-lab"
+version = "0.1.0"
+description = "Fictional offline checks for group selection rates, notice, human review, appeal and adverse-action reasons"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
